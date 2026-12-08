@@ -33,41 +33,41 @@
 
     const INITIAL_CATALOG = [
       // Gentlemen (G01 - G99)
-      { code: 'G01', category: 'Gentlemen', name: 'Gentlmen Packout', price: 500, begQty: 12 },
-      { code: 'G02', category: 'Gentlemen', name: 'Gentlmen T-sheert short slive', price: 1000, begQty: 6 },
-      { code: 'G03', category: 'Gentlemen', name: 'Gentlmen T-sheert long slive', price: 1200, begQty: 6 },
-      { code: 'G04', category: 'Gentlemen', name: 'T-sheart long slive (heavy)', price: 1500, begQty: 0 },
+      { code: 'G01', category: 'Gentlemen', name: 'Gentlemen Packout', price: 500, begQty: 12 },
+      { code: 'G02', category: 'Gentlemen', name: 'Gentlemen T-shirt short sleeve', price: 1000, begQty: 6 },
+      { code: 'G03', category: 'Gentlemen', name: 'Gentlemen T-shirt long sleeve', price: 1200, begQty: 6 },
+      { code: 'G04', category: 'Gentlemen', name: 'T-shirt long sleeve (heavy)', price: 1500, begQty: 0 },
 
       // Kids (K100 - K199)
       { code: 'K100', category: 'Kids', name: 'Kids Packout small', price: 150, begQty: 10 },
-      { code: 'K101', category: 'Kids', name: 'Kids Packout medem (medium)', price: 200, begQty: 10 },
+      { code: 'K101', category: 'Kids', name: 'Kids Packout medium', price: 200, begQty: 10 },
       { code: 'K102', category: 'Kids', name: 'Kids Packout large', price: 200, begQty: 10 },
-      { code: 'K103', category: 'Kids', name: 'Kids T-sheert Girl small', price: 500, begQty: 20 },
-      { code: 'K104', category: 'Kids', name: 'Kids T-sheert Girl medem (medium)', price: 500, begQty: 18 },
-      { code: 'K105', category: 'Kids', name: 'Kids T-sheert Girl large', price: 550, begQty: 18 },
+      { code: 'K103', category: 'Kids', name: 'Kids T-shirt Girl small', price: 500, begQty: 20 },
+      { code: 'K104', category: 'Kids', name: 'Kids T-shirt Girl medium', price: 500, begQty: 18 },
+      { code: 'K105', category: 'Kids', name: 'Kids T-shirt Girl large', price: 550, begQty: 18 },
       { code: 'K106', category: 'Kids', name: 'Kids T-shirt Boy small', price: 0, begQty: 0 },
-      { code: 'K107', category: 'Kids', name: 'Kids T-shirt Boy medem (medium)', price: 0, begQty: 0 },
-      { code: 'K108', category: 'Kids', name: 'Kids T-sheert Boy large box', price: 650, begQty: 9 },
+      { code: 'K107', category: 'Kids', name: 'Kids T-shirt Boy medium', price: 0, begQty: 0 },
+      { code: 'K108', category: 'Kids', name: 'Kids T-shirt Boy large box', price: 650, begQty: 9 },
       { code: 'K109', category: 'Kids', name: 'Kids Tight small-up 8-16', price: 500, begQty: 50 },
       { code: 'K110', category: 'Kids', name: 'Kids Tight Large 18-24', price: 600, begQty: 20 },
       { code: 'K111', category: 'Kids', name: 'Kids Tight large /10-15y/', price: 0, begQty: 0 },
-      { code: 'K112', category: 'Kids', name: 'Kids pijama', price: 1250, begQty: 12 },
-      { code: 'K113', category: 'Kids', name: 'Kids Pijama medem /6-10y/', price: 1250, begQty: 0 },
-      { code: 'K114', category: 'Kids', name: 'Kids Pijama large /10-15y/', price: 0, begQty: 0 },
+      { code: 'K112', category: 'Kids', name: 'Kids pajama', price: 1250, begQty: 12 },
+      { code: 'K113', category: 'Kids', name: 'Kids Pajama medium /6-10y/', price: 1250, begQty: 0 },
+      { code: 'K114', category: 'Kids', name: 'Kids Pajama large /10-15y/', price: 0, begQty: 0 },
       { code: 'K115', category: 'Kids', name: 'Kids kalise', price: 100, begQty: 18 },
       { code: 'K116', category: 'Kids', name: 'Kids pants', price: 300, begQty: 9 },
 
       // Ladies (L200 - L499)
       { code: 'L200', category: 'Ladies', name: 'Ladies Packout', price: 250, begQty: 12 },
-      { code: 'L201', category: 'Ladies', name: 'Ladies T-sheert', price: 600, begQty: 12 },
-      { code: 'L202', category: 'Ladies', name: 'Ladies T-sheert long slive', price: 800, begQty: 5 },
+      { code: 'L201', category: 'Ladies', name: 'Ladies T-shirt', price: 600, begQty: 12 },
+      { code: 'L202', category: 'Ladies', name: 'Ladies T-shirt long sleeve', price: 800, begQty: 5 },
       { code: 'L203', category: 'Ladies', name: 'Ladies Tight wel', price: 1500, begQty: 9 },
-      { code: 'L204', category: 'Ladies', name: 'Ladies Tight prignant', price: 1300, begQty: 6 },
+      { code: 'L204', category: 'Ladies', name: 'Ladies Tight pregnant', price: 1300, begQty: 6 },
       { code: 'L205', category: 'Ladies', name: 'Ladies Tight normal', price: 0, begQty: 0 },
-      { code: 'L206', category: 'Ladies', name: 'Ladies Pijama 3 pic', price: 2500, begQty: 8 },
-      { code: 'L207', category: 'Ladies', name: 'Ladies pjama plus size', price: 2800, begQty: 4 },
-      { code: 'L208', category: 'Ladies', name: 'Ladies Pijama 2pic (2-piece)', price: 0, begQty: 0 },
-      { code: 'L209', category: 'Ladies', name: 'Ladies Brest feed', price: 2500, begQty: 5 },
+      { code: 'L206', category: 'Ladies', name: 'Ladies Pajama 3 pic', price: 2500, begQty: 8 },
+      { code: 'L207', category: 'Ladies', name: 'Ladies pajama plus size', price: 2800, begQty: 4 },
+      { code: 'L208', category: 'Ladies', name: 'Ladies Pajama 2pic (2-piece)', price: 0, begQty: 0 },
+      { code: 'L209', category: 'Ladies', name: 'Ladies Breast feed', price: 2500, begQty: 5 },
       { code: 'L210', category: 'Ladies', name: 'Ladies breast feed 1pic (1-piece)', price: 0, begQty: 0 },
       { code: 'L211', category: 'Ladies', name: 'Ladies tuta Cheer & Beery', price: 2500, begQty: 8 },
       { code: 'L212', category: 'Ladies', name: 'Ladies tuta Dert Breqref', price: 2800, begQty: 6 },
@@ -126,6 +126,12 @@
       a.remove();
       setTimeout(() => URL.revokeObjectURL(url), 2000);
     };
+
+    const fixName = (n) => String(n || '')
+      .replace(/medem \(medium\)/g, 'medium').replace(/Gentlmen/g, 'Gentlemen')
+      .replace(/T-she(e|a)rt/g, 'T-shirt').replace(/slive/g, 'sleeve').replace(/medem/g, 'medium')
+      .replace(/[Pp]ijama/g, 'Pajama').replace(/pjama/g, 'pajama')
+      .replace(/prignant/g, 'pregnant').replace(/Brest/g, 'Breast');
 
     const formatNum = (n) => Number(n || 0).toLocaleString('en-US');
 
@@ -794,6 +800,17 @@
       const [loginPin, setLoginPin] = useState('');
       const [loginErr, setLoginErr] = useState('');
       const [repRange, setRepRange] = useState('daily');
+
+      useEffect(() => {
+        const m = customers.find((c) => c.key === customer.trim().toLowerCase());
+        setCustPhone(m ? m.phone || '' : '');
+        setCustNote(m ? m.note || '' : '');
+      }, [customer]);
+
+      useEffect(() => {
+        const fixed = catalog.map((c) => ({ ...c, name: fixName(c.name) }));
+        if (fixed.some((c, i) => c.name !== catalog[i].name)) setCatalog(fixed);
+      }, [catalog]);
 
       useEffect(() => {
         try { localStorage.setItem(STORAGE_KEYS.PINS, JSON.stringify(pins)); } catch {}
